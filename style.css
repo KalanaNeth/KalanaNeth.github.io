@@ -691,3 +691,29 @@ button, input, textarea, select { max-width:100%; }
     transition-duration:.01ms !important;
   }
 }
+
+
+/* TaskFlow project card artwork */
+.project-art.taskflow-art {
+  background:
+    radial-gradient(circle at 78% 18%, rgba(143, 126, 255, .42), transparent 32%),
+    linear-gradient(135deg, #101a35 0%, #1d2d56 52%, #3d4b9a 100%);
+  color: #f7f7ff;
+  position: relative;
+  overflow: hidden;
+}
+.project-art.taskflow-art::before {
+  content: "";
+  position: absolute;
+  width: 150px;
+  height: 150px;
+  right: -35px;
+  bottom: -65px;
+  border: 1px solid rgba(255,255,255,.24);
+  border-radius: 28px;
+  transform: rotate(28deg);
+  box-shadow: 0 0 0 16px rgba(255,255,255,.035), 0 0 0 34px rgba(255,255,255,.025);
+}
+.project-art.taskflow-art b {
+  letter-spacing: .12em;
+}
